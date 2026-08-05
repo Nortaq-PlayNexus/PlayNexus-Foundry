@@ -1,0 +1,145 @@
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 220 20% 97%;
+    --foreground: 222 24% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 24% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 24% 12%;
+    --primary: 14 86% 52%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 14% 90%;
+    --secondary-foreground: 222 24% 12%;
+    --muted: 220 14% 91%;
+    --muted-foreground: 222 10% 45%;
+    --accent: 14 86% 94%;
+    --accent-foreground: 14 86% 30%;
+    --destructive: 0 74% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 62% 34%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 44%;
+    --warning-foreground: 0 0% 100%;
+    --border: 220 13% 85%;
+    --input: 220 13% 80%;
+    --ring: 14 86% 52%;
+    --radius: 0.625rem;
+
+    --sidebar-background: 220 20% 96%;
+    --sidebar-foreground: 222 24% 12%;
+    --sidebar-primary: 14 86% 52%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 14 86% 92%;
+    --sidebar-accent-foreground: 14 86% 30%;
+    --sidebar-border: 220 13% 84%;
+    --sidebar-ring: 14 86% 52%;
+
+    --brand-ember: 14 86% 52%;
+    --brand-forge: 263 68% 52%;
+    --brand-nexus: 200 92% 50%;
+  }
+
+  .dark {
+    --background: 222 26% 7%;
+    --foreground: 220 18% 92%;
+    --card: 222 22% 10%;
+    --card-foreground: 220 18% 92%;
+    --popover: 222 24% 9%;
+    --popover-foreground: 220 18% 92%;
+    --primary: 14 86% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 222 14% 16%;
+    --secondary-foreground: 220 18% 92%;
+    --muted: 222 14% 15%;
+    --muted-foreground: 222 12% 62%;
+    --accent: 14 60% 22%;
+    --accent-foreground: 14 86% 78%;
+    --destructive: 0 70% 48%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 152 62% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --border: 222 16% 17%;
+    --input: 222 16% 20%;
+    --ring: 14 86% 55%;
+
+    --sidebar-background: 222 26% 8%;
+    --sidebar-foreground: 220 18% 92%;
+    --sidebar-primary: 14 86% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 14% 15%;
+    --sidebar-accent-foreground: 220 18% 92%;
+    --sidebar-border: 222 16% 16%;
+    --sidebar-ring: 14 86% 55%;
+
+    --brand-ember: 14 86% 55%;
+    --brand-forge: 263 68% 60%;
+    --brand-nexus: 200 92% 55%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply bg-background font-body text-foreground antialiased;
+    font-feature-settings: 'cv11', 'ss01';
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-primary/20 text-primary;
+  }
+}
+
+@layer utilities {
+  .text-gradient {
+    background: linear-gradient(
+      135deg,
+      hsl(var(--brand-ember)) 0%,
+      hsl(var(--brand-forge)) 55%,
+      hsl(var(--brand-nexus)) 100%
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .forge-surface {
+    @apply rounded-lg border bg-card text-card-foreground shadow-sm;
+  }
+
+  .focus-ring {
+    @apply outline-none ring-offset-background focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

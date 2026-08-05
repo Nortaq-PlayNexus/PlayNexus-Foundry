@@ -1,0 +1,5 @@
+name: PlayNexus Foundry
+description: 'Forge game-server commands and configurations with confidence.'
+# https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository
+labels:
+  - foundry

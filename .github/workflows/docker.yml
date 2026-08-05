@@ -1,0 +1,32 @@
+name: Docker
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  build-image:
+    name: Build container image
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build image
+        run: docker build -f docker/Dockerfile -t playnexus-foundry:ci .
+
+      - name: Smoke test image
+        run: |
+          docker run -d --name foundry-smoke -p 8080:80 playnexus-foundry:ci
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8080/ >/dev/null 2>&1; then break; fi
+            sleep 1
+          done
+          curl -fsS http://localhost:8080/ | grep -q "PlayNexus Foundry"
+          curl -fsSI http://localhost:8080/ | grep -qi "Content-Security-Policy"
+          docker rm -f foundry-smoke

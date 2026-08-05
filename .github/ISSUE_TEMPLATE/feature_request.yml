@@ -1,0 +1,32 @@
+name: Feature request
+description: Suggest an idea for PlayNexus Foundry.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: 'Thanks for suggesting an improvement.'
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What problem would this feature solve?
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: Describe how you imagine this feature working.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Any alternative approaches you considered?
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      options:
+        - label: I would like to help implement this feature.
