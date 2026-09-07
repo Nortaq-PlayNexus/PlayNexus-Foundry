@@ -1,27 +1,32 @@
-<h1 align="center">PlayNexus Foundry</h1>
-
 <p align="center">
-  <em>Forge game-server commands and configurations with confidence.</em>
+  <img src="https://img.shields.io/badge/FOUNDRY-GAME%20SERVER%20FORGE-ffc430?style=flat-square&labelColor=0a0e1a" alt="foundry" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/build-passing-2ea44f" alt="Build">
-  <img src="https://img.shields.io/badge/tests-72%20unit%20%2B%208%20e2e-passing-2ea44f" alt="Tests">
-  <img src="https://img.shields.io/badge/lint-clean-2ea44f" alt="Lint">
-  <img src="https://img.shields.io/badge/types-TypeScript%20strict-3178c6" alt="TypeScript">
-  <img src="https://img.shields.io/badge/license-MIT-blue" alt="License">
-</p>
+# PLAY NEXUS FOUNDRY :: GAME-SERVER CONFIG FORGE
+
+**Forge game-server commands and configurations with confidence.** A per-game settings model, live validation engine, and multi-format exports — all client-side, zero backend.
 
 <p align="center">
-  <a href="#highlights">Highlights</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#quick-start">Quick Start</a> ·
-  <a href="#project-structure">Structure</a> ·
-  <a href="#core-concepts">Concepts</a> ·
-  <a href="#contributing">Contributing</a>
+  <img src="https://img.shields.io/badge/TYPES-TYPESCRIPT%20STRICT-3178c6?style=flat-square&logo=typescript&logoColor=white&labelColor=0a0e1a" alt="typescript"/>
+  <img src="https://img.shields.io/badge/GAMES-11-B8FF1E?style=flat-square&labelColor=0a0e1a" alt="games"/>
+  <img src="https://img.shields.io/badge/EXPORTS-8%20FORMATS-00E5FF?style=flat-square&labelColor=0a0e1a" alt="exports"/>
+  <img src="https://img.shields.io/badge/TESTS-72%20UNIT%20%2B%208%20E2E-3dd5ff?style=flat-square&labelColor=0a0e1a" alt="tests"/>
+  <img src="https://img.shields.io/badge/PRIVACY-ZERO%20BACKEND-B8FF1E?style=flat-square&labelColor=0a0e1a" alt="privacy"/>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/LICENSE-MIT-ff3b3b?style=flat-square&labelColor=0a0e1a" alt="license"/></a>
 </p>
+
+<pre>
+IDENT ......... FOUNDRY-01
+CLASS ......... GAME-SERVER CONFIGURATION FORGE
+STATUS ........ ONLINE / ACTIVE
+GAMES ......... ARK · PALWORLD · MINECRAFT · VALHEIM
+EXPORTS ....... CMD · INI · JSON · .ENV · SYSTEMD · DOCKER
+LINK .......... /PlayNexus-Foundry
+</pre>
 
 ---
+
+## // 01 :: SIGNAL
 
 PlayNexus Foundry is a web-based configuration forge for game-server administrators. It pairs a per-game settings model with a live validation engine and multi-format exporters, so you can craft, verify, and ship server configs in one workflow.
 
