@@ -49,7 +49,7 @@ PlayNexus Foundry is a web-based configuration forge for game-server administrat
 
 | Component  | Stack                            |
 | ---------- | -------------------------------- |
-| Framework  | React 19 + TypeScript strict     |
+| Framework  | React 18 + TypeScript strict     |
 | Bundler    | Vite 7                           |
 | Styling    | Tailwind CSS 4 + Radix UI        |
 | Testing    | Vitest (unit) + Playwright (e2e) |
