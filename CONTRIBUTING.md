@@ -4,7 +4,7 @@ Thank you for your interest in contributing! Foundry is an open-source PlayNexus
 
 ## Ways to contribute
 
-- Report bugs and request features via [GitHub Issues](https://github.com/PlayNexus/foundry/issues).
+- Report bugs and request features via [GitHub Issues](https://github.com/Nortaq-PlayNexus/PlayNexus-Foundry/issues).
 - Improve documentation and guides.
 - Add game definitions, templates, or export formats.
 - Fix bugs and add tests.
